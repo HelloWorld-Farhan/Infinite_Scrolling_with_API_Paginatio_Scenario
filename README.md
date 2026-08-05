@@ -2,6 +2,10 @@
 
 This is a simple Android app I created for my internship task to demonstrate infinite scrolling and API pagination using Retrofit and RecyclerView.
 
+### 📥 Download the App (APK)
+You can test the app directly by downloading and installing the APK from here:
+**[Download PaginationApp.apk](https://drive.google.com/file/d/1OIq06ryBPItsTGvyFUEL-UBhUNiPxuwp/view?usp=sharing)**
+
 ## Features I implemented:
 - **Infinite Scrolling:** The app uses `RecyclerView.OnScrollListener` to check when we hit the bottom of the list, and then it automatically asks for the next page of users.
 - **Fake API with Retrofit:** Since there was no real API link, I made a `FakeApiInterceptor` which creates the dummy data locally (20 users at a time) and even adds a small delay so we can see the loading bar, just like a real server.
